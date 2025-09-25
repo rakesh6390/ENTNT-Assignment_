@@ -272,5 +272,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **TalentFlow** - Streamlining talent management for modern HR teams.
-#   E N T N T - A s s i g n m e n t _  
- 
